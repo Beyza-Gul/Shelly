@@ -1,17 +1,65 @@
-# flowmoney
 
-A new Flutter project.
+# 🐢 Shelly — Smart Personal Finance
 
-## Getting Started
+Shelly is a personal finance and budget management mobile application developed with Flutter and Dart. It helps users manage their finances, track expenses, set savings goals, and automate financial habits.
 
-This project is a starting point for a Flutter application.
+## 🎯 Project Objective
 
-A few resources to get you started if this is your first Flutter project:
+To make personal financial management easier, more accessible, and more engaging through a user-friendly interface and smart financial automation.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## ✨ Features
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- Income and expense tracking
+- Personal finance dashboard
+- Monthly budget management
+- Category-based expense tracking
+- Savings goal management
+- Rule-based financial automation
+- Automatic savings allocation
+- Budget limit notifications
+- Interactive turtle mascot
+
+## 🛠️ Technologies
+
+- Flutter
+- Dart
+- Material Design
+- Android SDK
+- Git & GitHub
+
+## 📂 Project Structure
+
+- `lib/models/` — Data models
+- `lib/screens/` — Application screens
+- `lib/services/` — Business logic and automation
+- `lib/theme/` — Application styling
+- `assets/images/` — Visual assets
+- `lib/main.dart` — Application entry point
+
+## 🚀 Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Beyza-Gul/Shelly.git
+cd Shelly
+flutter pub get
+flutter run
+```
+
+## 📱 Android APK
+
+To generate a release APK:
+
+```bash
+flutter build apk --release
+```
+
+## 👩‍💻 Developer
+
+**Beyza Gül**
+
+Computer Engineering Student  
+Istanbul Beykent University
+
+Developed as part of the Mobile Programming course.
